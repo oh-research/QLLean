@@ -13,7 +13,9 @@
 		84BFD08C8F745279F77A2A7A /* qlleanPreview.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 7BE4934F420A5B499A15FB17 /* qlleanPreview.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		8C1FEA17AB8D334C66122225 /* LeanTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52DC523369F465DA1A52EAF1 /* LeanTheme.swift */; };
 		A03CD12D93D471D1CD451FBB /* QLLeanApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0249D7AEB790464891C9B586 /* QLLeanApp.swift */; };
+		CB2B6DA8A13B9F12846F4F90 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F0D93CD02BE0E96D3891E50 /* ContentView.swift */; };
 		F296DE2A7AD73A6A197ED883 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1C155A2D85330BC1CCF1FE6C /* Assets.xcassets */; };
+		F4893795190F40B42783681C /* ExtensionStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F8BEEDE4269782AD8120C86 /* ExtensionStatus.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -44,10 +46,12 @@
 		0249D7AEB790464891C9B586 /* QLLeanApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QLLeanApp.swift; sourceTree = "<group>"; };
 		068BBE90F53992B31ACE4935 /* LeanVocabulary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeanVocabulary.swift; sourceTree = "<group>"; };
 		1C155A2D85330BC1CCF1FE6C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3F8BEEDE4269782AD8120C86 /* ExtensionStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtensionStatus.swift; sourceTree = "<group>"; };
 		41A7855AAE0029D3EA231BC1 /* qlleanPreview.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = qlleanPreview.entitlements; sourceTree = "<group>"; };
 		52DC523369F465DA1A52EAF1 /* LeanTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeanTheme.swift; sourceTree = "<group>"; };
 		7BE4934F420A5B499A15FB17 /* qlleanPreview.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = qlleanPreview.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		9AD632D5A7CB660004565E4D /* LeanTokenizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeanTokenizer.swift; sourceTree = "<group>"; };
+		9F0D93CD02BE0E96D3891E50 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		B5865918F35272742E4F268C /* PreviewViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewViewController.swift; sourceTree = "<group>"; };
 		B6DFA1935A5703DF75DBA8E2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		C33E7E37750FCFB9CC0ACE0B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
@@ -77,6 +81,8 @@
 			isa = PBXGroup;
 			children = (
 				1C155A2D85330BC1CCF1FE6C /* Assets.xcassets */,
+				9F0D93CD02BE0E96D3891E50 /* ContentView.swift */,
+				3F8BEEDE4269782AD8120C86 /* ExtensionStatus.swift */,
 				B6DFA1935A5703DF75DBA8E2 /* Info.plist */,
 				0249D7AEB790464891C9B586 /* QLLeanApp.swift */,
 			);
@@ -202,6 +208,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CB2B6DA8A13B9F12846F4F90 /* ContentView.swift in Sources */,
+				F4893795190F40B42783681C /* ExtensionStatus.swift in Sources */,
 				A03CD12D93D471D1CD451FBB /* QLLeanApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -290,7 +298,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 15.0;
-				MARKETING_VERSION = 0.1.0;
+				MARKETING_VERSION = 0.1.1;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -386,7 +394,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 15.0;
-				MARKETING_VERSION = 0.1.0;
+				MARKETING_VERSION = 0.1.1;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				OTHER_CODE_SIGN_FLAGS = "--timestamp";
