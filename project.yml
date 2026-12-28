@@ -1,0 +1,67 @@
+# Source of truth for qllean.xcodeproj. Regenerate with: xcodegen generate
+name: qllean
+options:
+  bundleIdPrefix: com.ohresearch
+  deploymentTarget:
+    macOS: "15.0"
+settings:
+  base:
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.0"
+    DEVELOPMENT_TEAM: GBNQDWF6VV
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: Developer ID Application
+    CODE_SIGN_INJECT_BASE_ENTITLEMENTS: NO
+    OTHER_CODE_SIGN_FLAGS: --timestamp
+    ENABLE_HARDENED_RUNTIME: YES
+targets:
+  QLLean:
+    type: application
+    platform: macOS
+    sources: [qllean]
+    dependencies:
+      - target: qlleanPreview
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ohresearch.qllean
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    info:
+      path: qllean/Info.plist
+      properties:
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSMinimumSystemVersion: $(MACOSX_DEPLOYMENT_TARGET)
+        # Must live in the app, not the appex: lsregister does not reliably
+        # pick up type declarations from nested bundles.
+        UTImportedTypeDeclarations:
+          - UTTypeIdentifier: org.lean-lang.lean
+            UTTypeDescription: Lean Source File
+            UTTypeConformsTo: [public.source-code]
+            UTTypeTagSpecification:
+              public.filename-extension: [lean]
+  qlleanPreview:
+    type: app-extension
+    platform: macOS
+    sources: [qlleanPreview]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ohresearch.qllean.qlleanPreview
+        CODE_SIGN_ENTITLEMENTS: qlleanPreview/qlleanPreview.entitlements
+    info:
+      path: qlleanPreview/Info.plist
+      properties:
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSMinimumSystemVersion: $(MACOSX_DEPLOYMENT_TARGET)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.quicklook.preview
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).PreviewViewController
+          NSExtensionAttributes:
+            QLSupportedContentTypes: [org.lean-lang.lean]
+            QLSupportsSearchableItems: false
+schemes:
+  QLLean:
+    build:
+      targets:
+        QLLean: all

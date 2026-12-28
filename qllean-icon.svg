@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#FB923C"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1024" height="1024" rx="220" fill="url(#bg)"/>
+  <rect x="40" y="40" width="944" height="944" rx="190" fill="none" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="4"/>
+
+  <!-- For all, there exists -->
+  <g fill="#FFFFFF" transform="translate(12, 0)">
+    <path d="M130 215h100l95 245 95-245h100L380 555H270z"/>
+    <path d="M250 300h150v72H250z"/>
+    <path d="M590 215h270v340H590v-82h180v-50H620v-76h150v-50H590z"/>
+  </g>
+
+  <!-- Anonymous constructor brackets around an accent bar -->
+  <g fill="none" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M330 665L282 753L330 841"/>
+    <path d="M694 665L742 753L694 841"/>
+  </g>
+  <rect x="402" y="740" width="220" height="26" rx="10" fill="url(#accent)"/>
+</svg>
