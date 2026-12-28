@@ -15,7 +15,7 @@ struct ContentView: View {
             references
         }
         .frame(width: 450)
-        .task { isExtensionEnabled = await ExtensionStatus.waitUntilEnabled() }
+        .task { isExtensionEnabled = await ExtensionStatus.registerAndWait() }
     }
 
     // MARK: - Sections

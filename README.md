@@ -13,10 +13,14 @@ Requires macOS 15 or later.
 
 ```sh
 brew install --cask oh-research/tap/qllean
+open /Applications/QLLean.app
 ```
 
-Or download the DMG from [Releases](https://github.com/oh-research/QLLean/releases),
-move `QLLean.app` to Applications, and open it once so that macOS registers the extension.
+Or download the DMG from [Releases](https://github.com/oh-research/QLLean/releases)
+and move `QLLean.app` to Applications.
+
+Open the app once after installing or updating. It registers the Quick Look extension
+and shows whether the extension is enabled.
 
 If the preview does not appear, enable QLLean under Quick Look extensions in System Settings.
 
