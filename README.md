@@ -3,6 +3,11 @@
 A macOS Quick Look extension that shows `.lean` files with syntax highlighting.
 Select a file in Finder and press Space.
 
+<p>
+  <img src="docs/light.png" width="49%" alt="A Lean file previewed in light mode, with colored keywords, comments, and theorem names">
+  <img src="docs/dark.png" width="49%" alt="The same Lean file previewed in dark mode">
+</p>
+
 - Colors follow the VS Code default themes and the system light/dark appearance.
 - Handles nested comments, doc comments, raw strings, and `«quoted names»`.
 - Native Swift, no web view and no bundled libraries.
@@ -39,6 +44,10 @@ Set your own signing team there before building.
 xcodegen generate
 open qllean.xcodeproj
 ```
+
+## License
+
+[MIT](LICENSE)
 
 ---
 
